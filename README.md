@@ -1,6 +1,6 @@
-# financeku
+# FinanceKu
 
-A new Flutter project.
+APlikasi Pencatatan Keuangan Berbasis Flutter
 
 ## Getting Started
 
